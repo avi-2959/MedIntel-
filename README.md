@@ -2,7 +2,7 @@
 
 A comprehensive, modern web application for managing laboratory tests. This project features a dual-portal system built on the MERN stack (MongoDB, Express, React, Node.js), complete with an Admin dashboard to manage lab test availability and a Patient portal to view and book tests.
 
-## 🚀 Features
+## Features
 
 - **Admin Portal**: 
   - Manage the daily availability of lab tests.
